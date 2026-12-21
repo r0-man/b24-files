@@ -1,0 +1,11 @@
+.crm-download-all-button {
+	margin-left: 6px;
+}
+
+.crm-download-all-download-frame {
+	position: absolute;
+	width: 0;
+	height: 0;
+	border: 0;
+	visibility: hidden;
+}
